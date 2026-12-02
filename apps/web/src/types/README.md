@@ -1,3 +1,3 @@
 # apps/web/src/types
 
-Frontend-specific TypeScript types and view models.
+Directory placeholder for `apps/web/src/types`.

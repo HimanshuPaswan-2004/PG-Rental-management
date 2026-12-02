@@ -1,3 +1,3 @@
 # apps/api/src/modules/properties
 
-PG property CRUD and multi-property management module.
+Directory placeholder for `apps/api/src/modules/properties`.

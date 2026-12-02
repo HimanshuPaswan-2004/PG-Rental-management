@@ -1,3 +1,3 @@
 # apps/web/src/modules/reports
 
-Frontend financial and occupancy reporting module.
+Directory placeholder for `apps/web/src/modules/reports`.

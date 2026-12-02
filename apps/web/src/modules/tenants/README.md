@@ -1,3 +1,3 @@
 # apps/web/src/modules/tenants
 
-Frontend tenant lifecycle and KYC module.
+Directory placeholder for `apps/web/src/modules/tenants`.

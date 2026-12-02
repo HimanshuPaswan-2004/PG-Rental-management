@@ -1,3 +1,3 @@
 # apps/api/src/modules/notifications
 
-Meta WhatsApp Cloud API messaging and webhook handler module.
+Directory placeholder for `apps/api/src/modules/notifications`.

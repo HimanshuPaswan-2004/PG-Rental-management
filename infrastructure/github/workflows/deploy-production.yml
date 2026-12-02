@@ -1,0 +1,11 @@
+name: Deploy Production
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder step
+        run: echo "Deploy Production workflow placeholder"

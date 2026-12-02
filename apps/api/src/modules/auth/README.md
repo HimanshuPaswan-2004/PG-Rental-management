@@ -1,3 +1,3 @@
 # apps/api/src/modules/auth
 
-Authentication and session/JWT module.
+Directory placeholder for `apps/api/src/modules/auth`.

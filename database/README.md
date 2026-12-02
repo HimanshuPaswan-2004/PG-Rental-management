@@ -1,3 +1,3 @@
 # database
 
-Database layer powered by Cloudflare D1 and Drizzle ORM.
+Database schema, Drizzle migrations, seeds, and test factories for Cloudflare D1.

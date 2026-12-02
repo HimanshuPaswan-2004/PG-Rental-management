@@ -1,3 +1,3 @@
 # database/schema
 
-Drizzle ORM table schemas and entity relationships.
+Directory placeholder for `database/schema`.

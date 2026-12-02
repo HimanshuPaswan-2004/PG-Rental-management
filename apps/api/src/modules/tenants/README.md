@@ -1,3 +1,3 @@
 # apps/api/src/modules/tenants
 
-Tenant onboarding, bed assignment, and KYC metadata module.
+Directory placeholder for `apps/api/src/modules/tenants`.

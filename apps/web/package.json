@@ -1,0 +1,11 @@
+{
+  "name": "@pg-rental/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"Vite dev server placeholder\"",
+    "build": "echo \"Vite build placeholder\"",
+    "typecheck": "echo \"Typecheck placeholder\""
+  }
+}

@@ -1,3 +1,3 @@
 # packages/shared/src/types
 
-Shared API request/response and domain TypeScript interfaces.
+Directory placeholder for `packages/shared/src/types`.

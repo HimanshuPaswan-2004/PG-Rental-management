@@ -1,3 +1,3 @@
 # database/migrations
 
-Generated SQL migration files for Cloudflare D1.
+Directory placeholder for `database/migrations`.

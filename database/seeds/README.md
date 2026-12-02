@@ -1,3 +1,3 @@
 # database/seeds
 
-Development and staging database seed scripts.
+Directory placeholder for `database/seeds`.

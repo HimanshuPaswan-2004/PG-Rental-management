@@ -1,3 +1,3 @@
 # packages/shared/src/constants
 
-Shared enums, user roles, payment/invoice statuses, and WhatsApp template keys.
+Directory placeholder for `packages/shared/src/constants`.

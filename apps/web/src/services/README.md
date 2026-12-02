@@ -1,3 +1,3 @@
 # apps/web/src/services
 
-Frontend HTTP client, API service wrappers, and storage helpers.
+Directory placeholder for `apps/web/src/services`.

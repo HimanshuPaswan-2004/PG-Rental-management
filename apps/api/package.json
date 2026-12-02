@@ -1,0 +1,11 @@
+{
+  "name": "@pg-rental/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"Wrangler dev placeholder\"",
+    "build": "echo \"API build placeholder\"",
+    "typecheck": "echo \"Typecheck placeholder\""
+  }
+}

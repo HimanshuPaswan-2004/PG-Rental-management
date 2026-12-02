@@ -1,3 +1,3 @@
 # apps/web/src/modules/complaints
 
-Frontend complaint and maintenance ticket module.
+Directory placeholder for `apps/web/src/modules/complaints`.
